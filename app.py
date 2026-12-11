@@ -432,3 +432,5 @@ with st.expander("🧠 How the Model Works — Technical Architecture & Data Sci
         **3. Cannibalization Guardrail & ROI**
         * Enforces a dynamic **Haversine Proximity Buffer** (default $3.0\text{ km}$) around existing Migros branches so new openings capture competitor market share without cannibalizing existing sales.
         """)
+        st.markdown("---")
+st.caption("⚠️ **Disclaimer:** Independent academic & portfolio project built using publicly available OpenStreetMap (Overpass) and BFS data. Not officially affiliated with or endorsed by Migros-Genossenschafts-Bund.")
